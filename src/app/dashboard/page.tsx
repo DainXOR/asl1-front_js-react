@@ -52,7 +52,9 @@ export default function DashboardPage() {
           )}
           <nav className="flex flex-col gap-2 mt-8">
             <Link href="/transference" className="px-4 py-2 rounded transition-colors font-medium text-foreground hover:bg-blue-50 dark:hover:bg-blue-900/30">Transfer Funds</Link>
+            <Link href="/deposit" className="px-4 py-2 rounded transition-colors font-medium text-foreground hover:bg-blue-50 dark:hover:bg-blue-900/30">Deposit Funds</Link>
             <Link href="/history" className="px-4 py-2 rounded transition-colors font-medium text-foreground hover:bg-blue-50 dark:hover:bg-blue-900/30">Transaction History</Link>
+            
           </nav>
         </div>
         <button
